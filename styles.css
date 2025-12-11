@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #a5ccdf;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+.resultado {
+    background-color: rgb(177, 164, 235);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-top: 20px;
+    font-size: 18px;
+}
